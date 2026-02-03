@@ -1,0 +1,21 @@
+# Build / cache
+__pycache__/
+*.py[cod]
+*.pyo
+build/
+dist/
+*.spec
+*.manifest
+
+# Runtime (giữ gui_config.json nếu cần backup cấu hình)
+# gui_config.json
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
